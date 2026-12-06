@@ -17,9 +17,9 @@ Skills Demonstrated
  - Sold vehicles had an average price of £14,664.
  - BMW vehicles recorded the highest average vehicle price.
  - Vauxhall vehicles recorded the lowest average vehicle price.
- - 
+   
 Recommendation
 Review pricing strategies for higher-priced vehicles and consider promotional discounts to improve sales performance.
 
 Dashboard Preview
-See the dashboard screenshot included in this repository.
+See dashboard.png for a preview of the completed dashboard. 
